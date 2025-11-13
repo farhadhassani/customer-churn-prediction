@@ -1,0 +1,41 @@
+{
+  "rf_best_params": {
+    "n_estimators": 400,
+    "min_samples_split": 6,
+    "min_samples_leaf": 2,
+    "max_features": "log2",
+    "max_depth": 6
+  },
+  "xgb_best_params": {
+    "subsample": 1.0,
+    "reg_lambda": 3,
+    "reg_alpha": 0.5,
+    "n_estimators": 200,
+    "min_child_weight": 5,
+    "max_depth": 3,
+    "learning_rate": 0.03,
+    "gamma": 0.25,
+    "colsample_bytree": 0.8
+  },
+  "metrics": {
+    "logistic_regression": {
+      "recall_churn": 0.4375,
+      "precision_churn": 0.28,
+      "f1_churn": 0.34146341463414637,
+      "roc_auc": 0.8651494565217391
+    },
+    "random_forest": {
+      "recall_churn": 0.5625,
+      "precision_churn": 0.2903225806451613,
+      "f1_churn": 0.3829787234042553,
+      "roc_auc": 0.8678668478260869
+    },
+    "xgboost": {
+      "recall_churn": 0.5625,
+      "precision_churn": 0.2903225806451613,
+      "f1_churn": 0.3829787234042553,
+      "roc_auc": 0.8766983695652174
+    }
+  },
+  "use_smote": true
+}

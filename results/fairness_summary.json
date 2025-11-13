@@ -1,0 +1,106 @@
+[
+  {
+    "feature": "Gender",
+    "present": true,
+    "disparity_ratio": 1.8095238095238095,
+    "biased": "Yes",
+    "categories": [
+      {
+        "feature": "Female",
+        "Total": 21,
+        "Churned": 2.0,
+        "Churn_Rate": 0.09523809523809523,
+        "Include": true,
+        "Churn_Rate_Pct": 9.523809523809524
+      },
+      {
+        "feature": "Male",
+        "Total": 19,
+        "Churned": 1.0,
+        "Churn_Rate": 0.05263157894736842,
+        "Include": true,
+        "Churn_Rate_Pct": 5.263157894736842
+      }
+    ]
+  },
+  {
+    "feature": "Geography",
+    "present": true,
+    "disparity_ratio": 1.1666666666666667,
+    "biased": "No",
+    "categories": [
+      {
+        "feature": "Spain",
+        "Total": 12,
+        "Churned": 1.0,
+        "Churn_Rate": 0.08333333333333333,
+        "Include": true,
+        "Churn_Rate_Pct": 8.333333333333332
+      },
+      {
+        "feature": "France",
+        "Total": 14,
+        "Churned": 1.0,
+        "Churn_Rate": 0.07142857142857142,
+        "Include": true,
+        "Churn_Rate_Pct": 7.142857142857142
+      },
+      {
+        "feature": "Germany",
+        "Total": 14,
+        "Churned": 1.0,
+        "Churn_Rate": 0.07142857142857142,
+        "Include": true,
+        "Churn_Rate_Pct": 7.142857142857142
+      }
+    ]
+  },
+  {
+    "feature": "IsActiveMember",
+    "present": true,
+    "disparity_ratio": 1.6363636363636365,
+    "biased": "Yes",
+    "categories": [
+      {
+        "feature": 1,
+        "Total": 22,
+        "Churned": 2.0,
+        "Churn_Rate": 0.09090909090909091,
+        "Include": true,
+        "Churn_Rate_Pct": 9.090909090909092
+      },
+      {
+        "feature": 0,
+        "Total": 18,
+        "Churned": 1.0,
+        "Churn_Rate": 0.05555555555555555,
+        "Include": true,
+        "Churn_Rate_Pct": 5.555555555555555
+      }
+    ]
+  },
+  {
+    "feature": "HasCrCard",
+    "present": true,
+    "disparity_ratio": Infinity,
+    "biased": "Yes",
+    "categories": [
+      {
+        "feature": 1,
+        "Total": 27,
+        "Churned": 3.0,
+        "Churn_Rate": 0.1111111111111111,
+        "Include": true,
+        "Churn_Rate_Pct": 11.11111111111111
+      },
+      {
+        "feature": 0,
+        "Total": 13,
+        "Churned": 0.0,
+        "Churn_Rate": 0.0,
+        "Include": true,
+        "Churn_Rate_Pct": 0.0
+      }
+    ]
+  }
+]

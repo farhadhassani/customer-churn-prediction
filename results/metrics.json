@@ -1,0 +1,123 @@
+{
+  "primary_model": "logistic_regression",
+  "metrics": {
+    "logistic_regression": {
+      "accuracy": 0.8,
+      "recall_churn": 0.75,
+      "precision_churn": 0.25,
+      "f1_churn": 0.375,
+      "roc_auc": 0.8158967391304348,
+      "pr_auc": 0.4277908336720213
+    },
+    "random_forest": {
+      "accuracy": 0.855,
+      "recall_churn": 0.5625,
+      "precision_churn": 0.2903225806451613,
+      "f1_churn": 0.3829787234042553,
+      "roc_auc": 0.8678668478260869,
+      "pr_auc": 0.30611440142090396
+    },
+    "xgboost": {
+      "accuracy": 0.855,
+      "recall_churn": 0.5625,
+      "precision_churn": 0.2903225806451613,
+      "f1_churn": 0.3829787234042553,
+      "roc_auc": 0.8766983695652174,
+      "pr_auc": 0.3616009316344303
+    }
+  },
+  "classification_report": {
+    "Retained": {
+      "precision": 0.9736842105263158,
+      "recall": 0.8043478260869565,
+      "f1-score": 0.8809523809523809,
+      "support": 184.0
+    },
+    "Churn": {
+      "precision": 0.25,
+      "recall": 0.75,
+      "f1-score": 0.375,
+      "support": 16.0
+    },
+    "accuracy": 0.8,
+    "macro avg": {
+      "precision": 0.611842105263158,
+      "recall": 0.7771739130434783,
+      "f1-score": 0.6279761904761905,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 0.9157894736842106,
+      "recall": 0.8,
+      "f1-score": 0.8404761904761905,
+      "support": 200.0
+    }
+  },
+  "optimal_thresholds": {
+    "best_f1_threshold": 0.9000000000000002,
+    "best_cost_threshold": 0.8000000000000002,
+    "best_f1_value": 0.46153846153846156,
+    "best_f1_recall": 0.375,
+    "best_f1_precision": 0.6,
+    "best_cost_value": 0.26,
+    "best_cost_recall": 0.5,
+    "best_cost_precision": 0.4,
+    "best_cost_f1": 0.4444444444444444
+  },
+  "cost_matrix": {
+    "cost_false_negative": 5.0,
+    "cost_false_positive": 1.0
+  },
+  "calibration": {
+    "brier_score": 0.14557639818168971,
+    "ece": 0.19063060511403726,
+    "calibration_quality": "acceptable",
+    "calibration_applied": false
+  },
+  "segment_analysis": {
+    "threshold_used": 0.8000000000000002,
+    "total_segments": 3,
+    "total_customers": 200,
+    "segments": [
+      {
+        "segment": "Low Value | <1y",
+        "segment_size": 153,
+        "churn_count": 12,
+        "churn_rate": 0.0784313725490196,
+        "recall_churn": 0.6666666666666666,
+        "precision_churn": 0.4,
+        "f1_churn": 0.5,
+        "true_positives": 8,
+        "false_positives": 12,
+        "false_negatives": 4,
+        "true_negatives": 129
+      },
+      {
+        "segment": "Medium Value | <1y",
+        "segment_size": 44,
+        "churn_count": 4,
+        "churn_rate": 0.09090909090909091,
+        "recall_churn": 0.0,
+        "precision_churn": 0.0,
+        "f1_churn": 0.0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 4,
+        "true_negatives": 40
+      },
+      {
+        "segment": "High Value | <1y",
+        "segment_size": 3,
+        "churn_count": 0,
+        "churn_rate": 0.0,
+        "recall_churn": 0.0,
+        "precision_churn": 0.0,
+        "f1_churn": 0.0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_negatives": 3
+      }
+    ]
+  }
+}

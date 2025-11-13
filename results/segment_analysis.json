@@ -1,0 +1,32 @@
+{
+  "by_active_member": {
+    "inactive": {
+      "avg_churn_prob": 0.2695354223251343,
+      "count": 530,
+      "high_risk_count": 0
+    },
+    "active": {
+      "avg_churn_prob": 0.2815636694431305,
+      "count": 470,
+      "high_risk_count": 0
+    }
+  },
+  "by_products": {
+    "1.0": {
+      "avg_churn_prob": 0.27835285663604736,
+      "count": 563
+    },
+    "2.0": {
+      "avg_churn_prob": 0.2851427495479584,
+      "count": 243
+    },
+    "3.0": {
+      "avg_churn_prob": 0.2655671536922455,
+      "count": 136
+    },
+    "4.0": {
+      "avg_churn_prob": 0.22533129155635834,
+      "count": 58
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "threshold_used": 0.8000000000000002,
+  "segments": [
+    {
+      "segment": "Low Value | <1y",
+      "segment_size": 153,
+      "churn_count": 12,
+      "churn_rate": 0.0784313725490196,
+      "recall_churn": 0.6666666666666666,
+      "precision_churn": 0.4,
+      "f1_churn": 0.5,
+      "true_positives": 8,
+      "false_positives": 12,
+      "false_negatives": 4,
+      "true_negatives": 129
+    },
+    {
+      "segment": "Medium Value | <1y",
+      "segment_size": 44,
+      "churn_count": 4,
+      "churn_rate": 0.09090909090909091,
+      "recall_churn": 0.0,
+      "precision_churn": 0.0,
+      "f1_churn": 0.0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 4,
+      "true_negatives": 40
+    },
+    {
+      "segment": "High Value | <1y",
+      "segment_size": 3,
+      "churn_count": 0,
+      "churn_rate": 0.0,
+      "recall_churn": 0.0,
+      "precision_churn": 0.0,
+      "f1_churn": 0.0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "true_negatives": 3
+    }
+  ]
+}

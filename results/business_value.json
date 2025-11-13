@@ -1,0 +1,11 @@
+{
+  "total_customers": 1305,
+  "high_risk_customers": 0,
+  "medium_risk_customers": 376,
+  "low_risk_customers": 929,
+  "annual_value_per_customer": 4743.637156022324,
+  "high_risk_total_value": 0.0,
+  "medium_risk_total_value": 1783607.570664394,
+  "potential_saved_value": 535082.2711993181,
+  "retention_roi": 14230.911468066972
+}
